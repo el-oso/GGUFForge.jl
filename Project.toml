@@ -1,0 +1,19 @@
+name = "GGUFForge"
+uuid = "89730939-f9c1-4f5e-8c07-c188a4890faa"
+version = "0.1.0"
+authors = ["el-oso <15278831+el-oso@users.noreply.github.com>"]
+
+[deps]
+BFloat16s = "ab4f0b2a-ad5b-11e8-123f-65d77653426b"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+Mmap = "a63ad114-7e13-5084-954f-fe012c677804"
+SafeTensors = "eeda0dda-7046-4914-a807-2495fc7abb89"
+TypeContracts = "c7a3f1e2-84b5-4d69-9e0a-1f2b3c4d5e6f"
+
+[compat]
+BFloat16s = "0.6"
+JSON = "1.6"
+Mmap = "1"
+SafeTensors = "1.2"
+TypeContracts = "0.14.4"
+julia = "1.10"

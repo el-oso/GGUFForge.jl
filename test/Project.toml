@@ -1,0 +1,9 @@
+[deps]
+BFloat16s = "ab4f0b2a-ad5b-11e8-123f-65d77653426b"
+GGUFFiles = "64b78412-f075-48b3-a385-7ef9f8f02b20"
+GGUFForge = "89730939-f9c1-4f5e-8c07-c188a4890faa"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SafeTensors = "eeda0dda-7046-4914-a807-2495fc7abb89"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+TypeContracts = "c7a3f1e2-84b5-4d69-9e0a-1f2b3c4d5e6f"
