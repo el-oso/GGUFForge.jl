@@ -1,6 +1,6 @@
 name = "GGUFForge"
 uuid = "89730939-f9c1-4f5e-8c07-c188a4890faa"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["el-oso <15278831+el-oso@users.noreply.github.com>"]
 
 [deps]
