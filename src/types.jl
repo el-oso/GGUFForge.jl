@@ -39,6 +39,7 @@ Base.@enum GGMLType::UInt32 begin
     GGML_TYPE_TQ1_0 = 34
     GGML_TYPE_TQ2_0 = 35
     GGML_TYPE_MXFP4 = 39
+    GGML_TYPE_FQ4_G256 = 44
 end
 
 # Element type <-> GGMLType, for the tensor dtypes GGUFForge actually reads/writes
@@ -108,6 +109,7 @@ const _GGML_TYPE_SIZE = Dict{GGMLType, Int}(
     GGML_TYPE_IQ2_XXS => 66, GGML_TYPE_IQ2_XS => 74, GGML_TYPE_IQ3_XXS => 98, GGML_TYPE_IQ1_S => 50,
     GGML_TYPE_IQ4_NL => 18, GGML_TYPE_IQ3_S => 110, GGML_TYPE_IQ2_S => 82, GGML_TYPE_IQ4_XS => 136,
     GGML_TYPE_IQ1_M => 56, GGML_TYPE_TQ1_0 => 54, GGML_TYPE_TQ2_0 => 66, GGML_TYPE_MXFP4 => 17,
+    GGML_TYPE_FQ4_G256 => 132,
 )
 const _GGML_BLCK_SIZE = Dict{GGMLType, Int}(
     GGML_TYPE_F32 => 1, GGML_TYPE_F16 => 1, GGML_TYPE_BF16 => 1,
@@ -119,6 +121,7 @@ const _GGML_BLCK_SIZE = Dict{GGMLType, Int}(
     GGML_TYPE_IQ2_XXS => 256, GGML_TYPE_IQ2_XS => 256, GGML_TYPE_IQ3_XXS => 256, GGML_TYPE_IQ1_S => 256,
     GGML_TYPE_IQ4_NL => 32, GGML_TYPE_IQ3_S => 256, GGML_TYPE_IQ2_S => 256, GGML_TYPE_IQ4_XS => 256,
     GGML_TYPE_IQ1_M => 256, GGML_TYPE_TQ1_0 => 256, GGML_TYPE_TQ2_0 => 256, GGML_TYPE_MXFP4 => 32,
+    GGML_TYPE_FQ4_G256 => 256,
 )
 
 ggml_type_size(t::GGMLType) = get(_GGML_TYPE_SIZE, t) do
